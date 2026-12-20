@@ -63,7 +63,7 @@
           },
           {
             "question": "Which animated film features a rat who wants to be a chef?",
-            "optionA": "Flushed Away",
+            "optionA": "An American Tail",
             "optionB": "Ratatouille",
             "optionC": "Stuart Little",
             "optionD": "Bolt",
@@ -238,7 +238,7 @@
             "correct": "A"
           },
           {
-            "question": "In which film does Humphrey Bogart say \"Here's looking at you, kid\"?",
+            "question": "In which film does Humphrey Bogart say \"We'll always have Paris\"?",
             "optionA": "Gone with the Wind",
             "optionB": "Casablanca",
             "optionC": "Citizen Kane",
@@ -387,7 +387,7 @@
           },
           {
             "question": "¿Qué película animada trata de una rata que quiere ser chef?",
-            "optionA": "Lo que el agua se llevó",
+            "optionA": "Fievel y el nuevo mundo",
             "optionB": "Ratatouille",
             "optionC": "Stuart Little",
             "optionD": "Bolt",
@@ -418,7 +418,7 @@
             "correct": "B"
           },
           {
-            "question": "¿En qué película alguien dice \"Volveré\"?",
+            "question": "¿En qué película alguien dice «Volveré»?",
             "optionA": "Terminator",
             "optionB": "Desafío total",
             "optionC": "Jungla de cristal",
@@ -562,7 +562,7 @@
             "correct": "A"
           },
           {
-            "question": "¿En qué película dice Humphrey Bogart «Here's looking at you, kid»?",
+            "question": "¿En qué película dice Humphrey Bogart «Siempre nos quedará París»?",
             "optionA": "Lo que el viento se llevó",
             "optionB": "Casablanca",
             "optionC": "Ciudadano Kane",
