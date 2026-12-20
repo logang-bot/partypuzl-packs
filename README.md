@@ -23,7 +23,8 @@ site is unreachable. Official (free) packs are not here; they ship inside the ap
         "truths": ["..."],
         "dares": ["..."],
         "sticky": [{ "text": "...", "presentContinuous": "...", "durationSeconds": 180 }],
-        "trivia": [{ "question": "...", "optionA": "...", "optionB": "...", "correct": "A" }]
+        "trivia": [{ "question": "...", "optionA": "...", "optionB": "...",
+                     "optionC": "...", "optionD": "...", "correct": "A" }]
       }
     }
   }
@@ -40,7 +41,11 @@ site is unreachable. Official (free) packs are not here; they ship inside the ap
   - Sticky dares need `sticky`. `text` is the dare, `presentContinuous` is how it reads while it's
     running ("holding eye contact with…"), and the duration label is built by the app from
     `durationSeconds`.
-  - Quiz needs `trivia`. `correct` is `"A"` or `"B"`.
+  - Quiz needs `trivia`. `optionA` and `optionB` are required, `optionC` and `optionD` are
+    optional (the app shows every option it gets, shuffled). Keep `correct` as `"A"` or `"B"` and
+    use C and D for wrong answers only: app versions before 4-option quizzes reject a `"C"` or
+    `"D"` key and ignore the extra options, so with the right answer in A or B they still play
+    the question as a two-option one.
 - A malformed entry (missing field, wrong type) is skipped, not fatal.
 - **`schemaVersion`**: only change it together with an app release that understands the new
   format. An app that sees an unknown version keeps its cached copy.
